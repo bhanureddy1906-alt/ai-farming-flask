@@ -6,10 +6,7 @@ def create_app():
     CORS(app)  # ✅ Enable CORS for all routes
 
     from .routes import main
-    app.register_blueprint(main)git add .
-git commit -m "Enable CORS"
-git push origin main
-
+    app.register_blueprint(main)
 
     return app
 CORS(app, resources={r"/*": {"origins": "http://10.189.250.200:3000"}})
